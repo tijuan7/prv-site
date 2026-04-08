@@ -1,0 +1,241 @@
+export default function PRVWixMockup() {
+  const featuredRecords = [
+    {
+      artist: "Donald Byrd",
+      album: "Places and Spaces",
+      note: "Soul-jazz futurism, lush grooves, and deep crate-digger energy.",
+    },
+    {
+      artist: "Lonnie Liston Smith",
+      album: "Expansions",
+      note: "Cosmic jazz warmth for late-night listening sessions.",
+    },
+    {
+      artist: "Roy Ayers",
+      album: "Everybody Loves the Sunshine",
+      note: "Sun-washed soul and jazz-funk that never leaves the bloodstream.",
+    },
+    {
+      artist: "Fela Kuti",
+      album: "Expensive Shit",
+      note: "Afrobeat power, rebellion, and raw analog spirit.",
+    },
+  ];
+
+  const videoTopics = [
+    "Inside My Jazz Listening Room",
+    "The Mizell Brothers Changed Everything",
+    "Best Jazz Records to Start a Collection",
+    "Audiophile Setup for Vinyl Lovers",
+    "Blue Note Essentials for New Collectors",
+    "Why Analog Listening Still Matters",
+  ];
+
+  const libraryCategories = ["Jazz", "Soul Jazz", "Afrobeat", "Hip Hop Roots", "Fusion"];
+
+  const soundSystem = [
+    ["Turntable", "Technics SL-1200"],
+    ["Cartridge", "Ortofon 2M Red"],
+    ["Preamp", "Fosi X5"],
+    ["Tube Amp", "Fosi GR40"],
+    ["Speakers", "KRK 6 Monitors"],
+    ["Subwoofers", "Klipsch R-120SW x2"],
+  ];
+
+  return (
+    <div className="min-h-screen bg-[#111111] text-[#F5E9D8] font-sans">
+      <header className="sticky top-0 z-50 border-b border-[#C8A24D]/20 bg-[#111111]/95 backdrop-blur">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
+          <div>
+            <p className="text-2xl font-black tracking-[0.2em] uppercase">PRV</p>
+            <p className="text-xs uppercase tracking-[0.35em] text-[#C8A24D]">Records for the People</p>
+          </div>
+          <nav className="hidden gap-6 text-sm uppercase tracking-[0.2em] md:flex">
+            <a href="#home" className="hover:text-[#C8A24D]">Home</a>
+            <a href="#about" className="hover:text-[#C8A24D]">About</a>
+            <a href="#library" className="hover:text-[#C8A24D]">Library</a>
+            <a href="#videos" className="hover:text-[#C8A24D]">Videos</a>
+            <a href="#system" className="hover:text-[#C8A24D]">Sound System</a>
+            <a href="#contact" className="hover:text-[#C8A24D]">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <section id="home" className="border-b border-[#C8A24D]/15">
+        <div className="mx-auto grid min-h-[82vh] max-w-7xl items-center gap-10 px-6 py-20 md:grid-cols-2">
+          <div>
+            <p className="mb-4 text-sm uppercase tracking-[0.35em] text-[#C8A24D]">People's Republic of Vinyl</p>
+            <h1 className="text-5xl font-black uppercase leading-none md:text-7xl">
+              A sanctuary for analog culture.
+            </h1>
+            <p className="mt-6 max-w-xl text-lg leading-8 text-[#F5E9D8]/85">
+              Jazz. Soul. Afrobeat. Hip-hop roots. Deep listening, record wisdom, and the warmth of wax.
+              PRV is where records are treated like living history.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a href="#videos" className="rounded-2xl bg-[#C46B2C] px-6 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-white shadow-lg shadow-[#C46B2C]/20">
+                Watch the Latest
+              </a>
+              <a href="#library" className="rounded-2xl border border-[#C8A24D]/50 px-6 py-3 text-sm font-semibold uppercase tracking-[0.2em] text-[#F5E9D8]">
+                Explore the Library
+              </a>
+            </div>
+          </div>
+
+          <div className="relative">
+            <div className="rounded-[2rem] border border-[#C8A24D]/20 bg-gradient-to-br from-[#201710] to-[#0d0d0d] p-8 shadow-2xl">
+              <div className="rounded-[2rem] border border-[#C8A24D]/15 bg-black/30 p-8">
+                <div className="mx-auto mb-8 flex h-64 w-64 items-center justify-center rounded-full border-8 border-[#111111] bg-[#1a1a1a] shadow-inner">
+                  <div className="flex h-24 w-24 items-center justify-center rounded-full border border-[#C8A24D]/40 bg-[#C46B2C] text-center text-xs font-bold uppercase tracking-[0.2em] text-white">
+                    PRV
+                  </div>
+                </div>
+                <div className="flex items-center justify-between text-sm uppercase tracking-[0.2em] text-[#F5E9D8]/70">
+                  <span>Technics 1200 energy</span>
+                  <span>Blue Note soul</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" className="border-b border-[#C8A24D]/15 bg-[#151515]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:grid-cols-2">
+          <div className="rounded-[2rem] border border-[#C8A24D]/20 bg-[#1a1a1a] p-8">
+            <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">The Republic</p>
+            <h2 className="mt-3 text-4xl font-black uppercase">Why PRV exists</h2>
+            <p className="mt-6 text-base leading-8 text-[#F5E9D8]/85">
+              The People’s Republic of Vinyl was founded for true listeners. In a world of compressed streaming
+              and disposable music, PRV stands for analog sound, cultural memory, and records that still speak with
+              force, beauty, and truth.
+            </p>
+          </div>
+          <div className="rounded-[2rem] border border-[#C8A24D]/20 bg-[#111111] p-8">
+            <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">Core Influences</p>
+            <div className="mt-6 grid grid-cols-2 gap-4 text-sm uppercase tracking-[0.2em]">
+              {['Blue Note', 'CTI', 'Flying Dutchman', 'Verve', 'Afrobeat', 'Rare Groove'].map((item) => (
+                <div key={item} className="rounded-2xl border border-[#C8A24D]/15 bg-[#171717] px-4 py-5 text-center">
+                  {item}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="library" className="border-b border-[#C8A24D]/15">
+        <div className="mx-auto max-w-7xl px-6 py-20">
+          <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">The Listening Library</p>
+              <h2 className="mt-3 text-4xl font-black uppercase">Featured records</h2>
+            </div>
+            <div className="flex flex-wrap gap-3 text-xs uppercase tracking-[0.2em]">
+              {libraryCategories.map((cat) => (
+                <span key={cat} className="rounded-full border border-[#C8A24D]/30 px-4 py-2 text-[#F5E9D8]/80">
+                  {cat}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+            {featuredRecords.map((record) => (
+              <div key={record.album} className="rounded-[2rem] border border-[#C8A24D]/15 bg-[#171717] p-5 shadow-lg">
+                <div className="mb-5 aspect-square rounded-[1.5rem] bg-gradient-to-br from-[#2a2118] to-[#0f0f0f]" />
+                <p className="text-xs uppercase tracking-[0.25em] text-[#C8A24D]">{record.artist}</p>
+                <h3 className="mt-2 text-2xl font-bold uppercase leading-tight">{record.album}</h3>
+                <p className="mt-4 text-sm leading-7 text-[#F5E9D8]/75">{record.note}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="videos" className="border-b border-[#C8A24D]/15 bg-[#151515]">
+        <div className="mx-auto max-w-7xl px-6 py-20">
+          <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">PRV Video Archive</p>
+          <h2 className="mt-3 text-4xl font-black uppercase">Latest episodes</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            {videoTopics.map((title) => (
+              <div key={title} className="rounded-[2rem] border border-[#C8A24D]/15 bg-[#111111] p-5">
+                <div className="mb-4 aspect-video rounded-[1.5rem] bg-gradient-to-br from-[#21170f] to-[#0b0b0b]" />
+                <h3 className="text-xl font-bold uppercase leading-tight">{title}</h3>
+                <p className="mt-3 text-sm leading-7 text-[#F5E9D8]/75">
+                  A deep-listening episode designed for collectors, music heads, and lovers of real analog culture.
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="system" className="border-b border-[#C8A24D]/15">
+        <div className="mx-auto max-w-7xl px-6 py-20">
+          <div className="mb-10 max-w-2xl">
+            <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">The Republic Sound System</p>
+            <h2 className="mt-3 text-4xl font-black uppercase">Built for real listening</h2>
+            <p className="mt-5 text-base leading-8 text-[#F5E9D8]/80">
+              A page for the audiophiles: the front end, amplification, speakers, and the gear philosophy behind the Republic.
+            </p>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+            {soundSystem.map(([label, value]) => (
+              <div key={label} className="rounded-[2rem] border border-[#C8A24D]/15 bg-[#171717] p-6">
+                <p className="text-xs uppercase tracking-[0.25em] text-[#C8A24D]">{label}</p>
+                <h3 className="mt-3 text-2xl font-bold uppercase">{value}</h3>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-[#C8A24D]/15 bg-[#C46B2C] text-white">
+        <div className="mx-auto max-w-7xl px-6 py-20 text-center">
+          <p className="text-sm uppercase tracking-[0.35em] text-white/80">Join the Republic</p>
+          <h2 className="mt-3 text-4xl font-black uppercase md:text-5xl">Discover records the algorithm forgot.</h2>
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-white/85">
+            Build your own listening life with weekly record highlights, deep cuts, and analog culture notes.
+          </p>
+          <div className="mx-auto mt-8 flex max-w-xl flex-col gap-4 sm:flex-row">
+            <input
+              className="h-14 flex-1 rounded-2xl border border-white/20 bg-white/10 px-5 text-base placeholder:text-white/60"
+              placeholder="Email address"
+            />
+            <button className="h-14 rounded-2xl bg-[#111111] px-8 text-sm font-semibold uppercase tracking-[0.2em]">
+              Join Now
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" className="bg-[#111111]">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:grid-cols-2">
+          <div>
+            <p className="text-sm uppercase tracking-[0.3em] text-[#C8A24D]">Contact the Republic</p>
+            <h2 className="mt-3 text-4xl font-black uppercase">Let’s talk records.</h2>
+            <p className="mt-6 max-w-lg text-base leading-8 text-[#F5E9D8]/80">
+              Connect for collaborations, vinyl conversations, YouTube features, and analog culture partnerships.
+            </p>
+            <div className="mt-8 space-y-3 text-sm uppercase tracking-[0.2em] text-[#F5E9D8]/75">
+              <p>YouTube</p>
+              <p>Instagram</p>
+              <p>Email</p>
+            </div>
+          </div>
+          <div className="rounded-[2rem] border border-[#C8A24D]/15 bg-[#171717] p-6">
+            <div className="grid gap-4">
+              <input className="h-14 rounded-2xl border border-[#C8A24D]/20 bg-[#111111] px-5 placeholder:text-[#F5E9D8]/35" placeholder="Name" />
+              <input className="h-14 rounded-2xl border border-[#C8A24D]/20 bg-[#111111] px-5 placeholder:text-[#F5E9D8]/35" placeholder="Email" />
+              <textarea className="min-h-[180px] rounded-2xl border border-[#C8A24D]/20 bg-[#111111] px-5 py-4 placeholder:text-[#F5E9D8]/35" placeholder="Message" />
+              <button className="h-14 rounded-2xl bg-[#C8A24D] px-6 text-sm font-semibold uppercase tracking-[0.2em] text-[#111111]">
+                Send Message
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
